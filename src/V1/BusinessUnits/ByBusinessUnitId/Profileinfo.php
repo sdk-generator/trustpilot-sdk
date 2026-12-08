@@ -12,8 +12,8 @@ final class Profileinfo extends \TrustpilotSDK\TrustpilotAPISDK
      *
      * Retrieve company profile information including contact details and social media links.
      */
-    public static function get(string $businessUnitId, \TrustpilotSDK\GetParams\V1\BusinessUnits\ByBusinessUnitId\Profileinfo $params): \TrustpilotSDK\DTOs\BusinessUnit\Profile
+    public static function get(string $businessUnitId, ?\TrustpilotSDK\Params\Query\V1\BusinessUnits\ByBusinessUnitId\Profileinfo\Get $query = null): \TrustpilotSDK\DTOs\BusinessUnit\Profile
     {
-        return self::client()->resource(\TrustpilotSDK\Resources\V1\BusinessUnits\ByBusinessUnitId\Profileinfo::class)->get($businessUnitId, $params);
+        return self::client()->resource(\TrustpilotSDK\Resources\V1\BusinessUnits\ByBusinessUnitId\Profileinfo::class)->get($businessUnitId, $query);
     }
 }

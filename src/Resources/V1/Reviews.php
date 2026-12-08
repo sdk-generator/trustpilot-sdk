@@ -31,10 +31,13 @@ final class Reviews extends \TrustpilotSDK\Client
      *
      * Fetch public review information by review ID.
      */
-    public function getByReviewId(string $reviewId, \TrustpilotSDK\GetParams\V1\Reviews\ByReviewId $params): \TrustpilotSDK\DTOs\Review2
+    public function getByReviewId(string $reviewId, ?\TrustpilotSDK\Params\Query\V1\Reviews\ByReviewId\Get $query = null): \TrustpilotSDK\DTOs\Review2
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \TrustpilotSDK\DTOs\Review2 $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_REVIEW_ID), path: ['reviewId' => $reviewId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET_BY_REVIEW_ID), path: ['reviewId' => $reviewId], query: $query);
         return $result;
     }
 }

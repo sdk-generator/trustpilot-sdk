@@ -21,9 +21,12 @@ final class Likes extends \TrustpilotSDK\Client
      *
      * Gets the list of consumers who have liked the review.
      */
-    public function get(string $reviewId, \TrustpilotSDK\GetParams\V1\Reviews\ByReviewId\Likes $params): void
+    public function get(string $reviewId, ?\TrustpilotSDK\Params\Query\V1\Reviews\ByReviewId\Likes\Get $query = null): void
     {
-        $this->executeArguments(self::operation(self::GET), path: ['reviewId' => $reviewId], parameters: $params);
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
+        $this->executeInputs(self::operation(self::GET), path: ['reviewId' => $reviewId], query: $query);
         return;
     }
 }

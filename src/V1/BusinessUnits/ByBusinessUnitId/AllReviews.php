@@ -12,8 +12,8 @@ final class AllReviews extends \TrustpilotSDK\TrustpilotAPISDK
      *
      * Retrieve paginated public reviews using pageToken cursor-based pagination, supporting up to 100,000 reviews.
      */
-    public static function get(string $businessUnitId, \TrustpilotSDK\GetParams\V1\BusinessUnits\ByBusinessUnitId\AllReviews $params): \TrustpilotSDK\DTOs\ReviewListResponse
+    public static function get(string $businessUnitId, ?\TrustpilotSDK\Params\Query\V1\BusinessUnits\ByBusinessUnitId\AllReviews\Get $query = null): \TrustpilotSDK\DTOs\ReviewListResponse
     {
-        return self::client()->resource(\TrustpilotSDK\Resources\V1\BusinessUnits\ByBusinessUnitId\AllReviews::class)->get($businessUnitId, $params);
+        return self::client()->resource(\TrustpilotSDK\Resources\V1\BusinessUnits\ByBusinessUnitId\AllReviews::class)->get($businessUnitId, $query);
     }
 }

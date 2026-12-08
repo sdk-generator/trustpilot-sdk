@@ -31,10 +31,13 @@ final class Profileinfo extends \TrustpilotSDK\Client
      *
      * Retrieve company profile information including contact details and social media links.
      */
-    public function get(string $businessUnitId, \TrustpilotSDK\GetParams\V1\BusinessUnits\ByBusinessUnitId\Profileinfo $params): \TrustpilotSDK\DTOs\BusinessUnit\Profile
+    public function get(string $businessUnitId, ?\TrustpilotSDK\Params\Query\V1\BusinessUnits\ByBusinessUnitId\Profileinfo\Get $query = null): \TrustpilotSDK\DTOs\BusinessUnit\Profile
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \TrustpilotSDK\DTOs\BusinessUnit\Profile $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['businessUnitId' => $businessUnitId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['businessUnitId' => $businessUnitId], query: $query);
         return $result;
     }
 }

@@ -12,8 +12,8 @@ final class Search extends \TrustpilotSDK\TrustpilotAPISDK
      *
      * Search for business units on Trustpilot, even if you only know part of the name.
      */
-    public static function get(\TrustpilotSDK\GetParams\V1\BusinessUnits\Search $params): \TrustpilotSDK\DTOs\BusinessUnit\Search\Response
+    public static function get(?\TrustpilotSDK\Params\Query\V1\BusinessUnits\Search\Get $query = null): \TrustpilotSDK\DTOs\BusinessUnit\Search\Response
     {
-        return self::client()->resource(\TrustpilotSDK\Resources\V1\BusinessUnits\Search::class)->get($params);
+        return self::client()->resource(\TrustpilotSDK\Resources\V1\BusinessUnits\Search::class)->get($query);
     }
 }

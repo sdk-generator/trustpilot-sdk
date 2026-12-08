@@ -2,23 +2,28 @@
 
 declare(strict_types=1);
 
-namespace TrustpilotSDK\GetParams\V1\Reviews\ByReviewId;
+namespace TrustpilotSDK\Params\Query\V1\Reviews\ByReviewId\WebLinks;
 
-final class WebLinks extends \SDKGenerator\Runtime\DTO
+final class Get extends \SDKGenerator\Runtime\QueryParams
 {
     public const array REQUIRED_FIELDS = [
         'apikey',
         'locale',
     ];
     public const array OPERATION_FIELDS = [
-        'path' => [],
         'query' => [
             'apikey' => 'apikey',
             'locale' => 'locale',
         ],
-        'header' => [],
     ];
 
     public string $apikey;
     public string $locale;
+
+    public function __construct(string $apikey, string $locale)
+    {
+        $this->apikey = $apikey;
+        $this->locale = $locale;
+        $this->validateLevel('request');
+    }
 }

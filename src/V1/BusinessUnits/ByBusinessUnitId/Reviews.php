@@ -12,8 +12,8 @@ final class Reviews extends \TrustpilotSDK\TrustpilotAPISDK
      *
      * Fetch public reviews for a business unit with filtering and sorting options.
      */
-    public static function get(string $businessUnitId, \TrustpilotSDK\GetParams\V1\BusinessUnits\ByBusinessUnitId\Reviews $params): \TrustpilotSDK\DTOs\ReviewListResponse
+    public static function get(string $businessUnitId, ?\TrustpilotSDK\Params\Query\V1\BusinessUnits\ByBusinessUnitId\Reviews\Get $query = null): \TrustpilotSDK\DTOs\ReviewListResponse
     {
-        return self::client()->resource(\TrustpilotSDK\Resources\V1\BusinessUnits\ByBusinessUnitId\Reviews::class)->get($businessUnitId, $params);
+        return self::client()->resource(\TrustpilotSDK\Resources\V1\BusinessUnits\ByBusinessUnitId\Reviews::class)->get($businessUnitId, $query);
     }
 }

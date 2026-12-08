@@ -35,7 +35,7 @@ composer require sdk-generator/trustpilot-sdk
 <?php
 use TrustpilotSDK\Configuration;
 use TrustpilotSDK\TrustpilotAPISDK;
-use TrustpilotSDK\GetParams\V1\BusinessUnits\Search as SearchParams;
+use TrustpilotSDK\Params\Query\V1\BusinessUnits\Search\Get as SearchParams;
 use TrustpilotSDK\V1\BusinessUnits\Search;
 use SDKGenerator\Runtime\Security\SecurityCredentials;
 
@@ -46,7 +46,7 @@ $configuration->securityCredentials = new SecurityCredentials(['ApiKey' => $apiK
 TrustpilotAPISDK::configure($configuration);
 
 // Find businesses by name; the contract also asks for the key as a query parameter.
-$page = Search::get(new SearchParams((object) ['apikey' => $apiKey, 'name' => 'example.com', 'country' => 'ES']));
+$page = Search::get(new SearchParams(apikey: $apiKey, name: 'example.com', country: 'ES'));
 
 echo $page->totalNumberOfBusinesses, " businesses found\n";
 ```
@@ -85,7 +85,7 @@ try {
 
 - The contract is a transcription of Trustpilot's documentation published at apis.io (see NOTICE.md); Trustpilot itself publishes no OpenAPI file.
 - The key is declared twice in that contract (a query parameter and a security scheme): pass it in both places, as above.
-- Version `0.1.0` is a first release: the API of the SDK follows the contract, and a regenerated contract can rename classes. Pin a version.
+- The public SDK follows the API contract. Pin a compatible version and review the changelog before upgrading.
 - The SDK has been checked against its contract (generation, static analysis, serialization of requests); it has not been run against the live service unless the section above says so. Use test credentials first.
 
 ## Documentation
