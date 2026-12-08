@@ -22,10 +22,13 @@ final class Categories extends \TrustpilotSDK\Client
      *
      * List categories associated with a business unit.
      */
-    public function get(string $businessUnitId, \TrustpilotSDK\GetParams\V1\BusinessUnits\ByBusinessUnitId\Categories $params): \TrustpilotSDK\DTOs\CategoryListResponse
+    public function get(string $businessUnitId, ?\TrustpilotSDK\Params\Query\V1\BusinessUnits\ByBusinessUnitId\Categories\Get $query = null): \TrustpilotSDK\DTOs\CategoryListResponse
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \TrustpilotSDK\DTOs\CategoryListResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['businessUnitId' => $businessUnitId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['businessUnitId' => $businessUnitId], query: $query);
         return $result;
     }
 }

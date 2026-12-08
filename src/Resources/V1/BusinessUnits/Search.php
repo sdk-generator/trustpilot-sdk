@@ -36,10 +36,13 @@ final class Search extends \TrustpilotSDK\Client
      *
      * Search for business units on Trustpilot, even if you only know part of the name.
      */
-    public function get(\TrustpilotSDK\GetParams\V1\BusinessUnits\Search $params): \TrustpilotSDK\DTOs\BusinessUnit\Search\Response
+    public function get(?\TrustpilotSDK\Params\Query\V1\BusinessUnits\Search\Get $query = null): \TrustpilotSDK\DTOs\BusinessUnit\Search\Response
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \TrustpilotSDK\DTOs\BusinessUnit\Search\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

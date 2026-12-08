@@ -12,8 +12,8 @@ final class Likes extends \TrustpilotSDK\TrustpilotAPISDK
      *
      * Gets the list of consumers who have liked the review.
      */
-    public static function get(string $reviewId, \TrustpilotSDK\GetParams\V1\Reviews\ByReviewId\Likes $params): void
+    public static function get(string $reviewId, ?\TrustpilotSDK\Params\Query\V1\Reviews\ByReviewId\Likes\Get $query = null): void
     {
-        self::client()->resource(\TrustpilotSDK\Resources\V1\Reviews\ByReviewId\Likes::class)->get($reviewId, $params);
+        self::client()->resource(\TrustpilotSDK\Resources\V1\Reviews\ByReviewId\Likes::class)->get($reviewId, $query);
     }
 }

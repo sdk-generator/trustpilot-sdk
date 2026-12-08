@@ -22,10 +22,13 @@ final class Latest extends \TrustpilotSDK\Client
      *
      * Gets the latest reviews written in a specific language.
      */
-    public function get(\TrustpilotSDK\GetParams\V1\Reviews\Latest $params): \TrustpilotSDK\Responses\V1\Reviews\Latest\Get
+    public function get(?\TrustpilotSDK\Params\Query\V1\Reviews\Latest\Get $query = null): \TrustpilotSDK\Responses\V1\Reviews\Latest\Get
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \TrustpilotSDK\Responses\V1\Reviews\Latest\Get $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

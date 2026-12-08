@@ -12,8 +12,8 @@ final class Latest extends \TrustpilotSDK\TrustpilotAPISDK
      *
      * Gets the latest reviews written in a specific language.
      */
-    public static function get(\TrustpilotSDK\GetParams\V1\Reviews\Latest $params): \TrustpilotSDK\Responses\V1\Reviews\Latest\Get
+    public static function get(?\TrustpilotSDK\Params\Query\V1\Reviews\Latest\Get $query = null): \TrustpilotSDK\Responses\V1\Reviews\Latest\Get
     {
-        return self::client()->resource(\TrustpilotSDK\Resources\V1\Reviews\Latest::class)->get($params);
+        return self::client()->resource(\TrustpilotSDK\Resources\V1\Reviews\Latest::class)->get($query);
     }
 }

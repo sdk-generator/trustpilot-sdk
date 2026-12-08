@@ -22,10 +22,10 @@ final class Reviews extends \TrustpilotSDK\Client
      *
      * Access private reviews including customer contact information and order IDs.
      */
-    public function get(string $businessUnitId, ?\TrustpilotSDK\GetParams\V1\PrivateResource\BusinessUnits\ByBusinessUnitId\Reviews $params = null): \TrustpilotSDK\DTOs\PrivateReviewListResponse
+    public function get(string $businessUnitId, ?\TrustpilotSDK\Params\Query\V1\PrivateResource\BusinessUnits\ByBusinessUnitId\Reviews\Get $query = null): \TrustpilotSDK\DTOs\PrivateReviewListResponse
     {
         /** @var \TrustpilotSDK\DTOs\PrivateReviewListResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['businessUnitId' => $businessUnitId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['businessUnitId' => $businessUnitId], query: $query);
         return $result;
     }
 }

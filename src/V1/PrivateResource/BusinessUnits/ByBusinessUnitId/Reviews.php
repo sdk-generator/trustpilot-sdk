@@ -12,8 +12,8 @@ final class Reviews extends \TrustpilotSDK\TrustpilotAPISDK
      *
      * Access private reviews including customer contact information and order IDs.
      */
-    public static function get(string $businessUnitId, ?\TrustpilotSDK\GetParams\V1\PrivateResource\BusinessUnits\ByBusinessUnitId\Reviews $params = null): \TrustpilotSDK\DTOs\PrivateReviewListResponse
+    public static function get(string $businessUnitId, ?\TrustpilotSDK\Params\Query\V1\PrivateResource\BusinessUnits\ByBusinessUnitId\Reviews\Get $query = null): \TrustpilotSDK\DTOs\PrivateReviewListResponse
     {
-        return self::client()->resource(\TrustpilotSDK\Resources\V1\PrivateResource\BusinessUnits\ByBusinessUnitId\Reviews::class)->get($businessUnitId, $params);
+        return self::client()->resource(\TrustpilotSDK\Resources\V1\PrivateResource\BusinessUnits\ByBusinessUnitId\Reviews::class)->get($businessUnitId, $query);
     }
 }

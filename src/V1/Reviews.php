@@ -12,8 +12,8 @@ final class Reviews extends \TrustpilotSDK\TrustpilotAPISDK
      *
      * Fetch public review information by review ID.
      */
-    public static function getByReviewId(string $reviewId, \TrustpilotSDK\GetParams\V1\Reviews\ByReviewId $params): \TrustpilotSDK\DTOs\Review2
+    public static function getByReviewId(string $reviewId, ?\TrustpilotSDK\Params\Query\V1\Reviews\ByReviewId\Get $query = null): \TrustpilotSDK\DTOs\Review2
     {
-        return self::client()->resource(\TrustpilotSDK\Resources\V1\Reviews::class)->getByReviewId($reviewId, $params);
+        return self::client()->resource(\TrustpilotSDK\Resources\V1\Reviews::class)->getByReviewId($reviewId, $query);
     }
 }

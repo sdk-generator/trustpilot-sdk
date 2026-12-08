@@ -24,9 +24,6 @@ final class Reviews extends \TrustpilotSDK\Client
             ],
         ],
         'responseType' => '\\TrustpilotSDK\\DTOs\\ReviewListResponse',
-        'querySerialization' => [
-            'stars' => 'multi',
-        ],
     ];
 
     /**
@@ -34,10 +31,13 @@ final class Reviews extends \TrustpilotSDK\Client
      *
      * Fetch public reviews for a business unit with filtering and sorting options.
      */
-    public function get(string $businessUnitId, \TrustpilotSDK\GetParams\V1\BusinessUnits\ByBusinessUnitId\Reviews $params): \TrustpilotSDK\DTOs\ReviewListResponse
+    public function get(string $businessUnitId, ?\TrustpilotSDK\Params\Query\V1\BusinessUnits\ByBusinessUnitId\Reviews\Get $query = null): \TrustpilotSDK\DTOs\ReviewListResponse
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \TrustpilotSDK\DTOs\ReviewListResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['businessUnitId' => $businessUnitId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['businessUnitId' => $businessUnitId], query: $query);
         return $result;
     }
 }
