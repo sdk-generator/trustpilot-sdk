@@ -6,5 +6,5 @@ namespace TrustpilotSDK\DTOs;
 
 final class CategoryListResponse extends \SDKGenerator\Runtime\DTO
 {
-    public \TrustpilotSDK\Collections\CategoryListResponse\CategoriesCollection $categories;
+    public \TrustpilotSDK\Collections\CategoryListResponse\CategoriesArray $categories;
 }

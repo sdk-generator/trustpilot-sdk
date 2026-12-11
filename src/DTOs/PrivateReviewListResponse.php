@@ -6,7 +6,7 @@ namespace TrustpilotSDK\DTOs;
 
 final class PrivateReviewListResponse extends \SDKGenerator\Runtime\DTO
 {
-    public \TrustpilotSDK\Collections\PrivateReviewListResponse\ReviewsCollection $reviews;
+    public \TrustpilotSDK\Collections\PrivateReviewArray $reviews;
     public int $totalNumberOfReviews;
 
     protected function assignMember(string $name, mixed $value): void

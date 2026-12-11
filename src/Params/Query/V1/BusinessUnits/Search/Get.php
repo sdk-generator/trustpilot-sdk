@@ -9,15 +9,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     public const array REQUIRED_FIELDS = [
         'apikey',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'apikey' => 'apikey',
-            'country' => 'country',
-            'name' => 'name',
-            'page' => 'page',
-            'perPage' => 'perPage',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'perPage' => [

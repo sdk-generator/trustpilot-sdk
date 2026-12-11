@@ -12,7 +12,7 @@ final class WebLinks extends \TrustpilotSDK\TrustpilotAPISDK
      *
      * Obtain links to the business unit's public profile page on Trustpilot.
      */
-    public static function get(string $businessUnitId, ?\TrustpilotSDK\Params\Query\V1\BusinessUnits\ByBusinessUnitId\WebLinks\Get $query = null): \TrustpilotSDK\Responses\V1\BusinessUnits\ByBusinessUnitId\WebLinks\Get
+    public static function get(string $businessUnitId, ?\TrustpilotSDK\Params\Query\V1\BusinessUnits\ByBusinessUnitId\WebLinks\Get $query = null): \stdClass
     {
         return self::client()->resource(\TrustpilotSDK\Resources\V1\BusinessUnits\ByBusinessUnitId\WebLinks::class)->get($businessUnitId, $query);
     }

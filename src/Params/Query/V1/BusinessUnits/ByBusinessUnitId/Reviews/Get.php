@@ -9,16 +9,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     public const array REQUIRED_FIELDS = [
         'apikey',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'apikey' => 'apikey',
-            'language' => 'language',
-            'orderBy' => 'orderBy',
-            'page' => 'page',
-            'perPage' => 'perPage',
-            'stars' => 'stars',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'stars' => 'multi',
@@ -46,7 +38,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
 
     public string $apikey;
     public ?string $language;
-    public ?\TrustpilotSDK\Enums\V1\BusinessUnits\ByBusinessUnitId\Reviews\Get\Query\OrderByEnum $orderBy;
+    public ?\TrustpilotSDK\Enums\OrderByEnum $orderBy;
     public ?int $page;
     public ?int $perPage {
         set {
@@ -60,7 +52,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     /**
      * @param list<int>|null|\SDKGenerator\Runtime\Omitted $stars
      */
-    public function __construct(string $apikey, string|null|\SDKGenerator\Runtime\Omitted $language = \SDKGenerator\Runtime\Omitted::Value, \TrustpilotSDK\Enums\V1\BusinessUnits\ByBusinessUnitId\Reviews\Get\Query\OrderByEnum|null|\SDKGenerator\Runtime\Omitted $orderBy = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $page = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $perPage = \SDKGenerator\Runtime\Omitted::Value, array|null|\SDKGenerator\Runtime\Omitted $stars = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(string $apikey, string|null|\SDKGenerator\Runtime\Omitted $language = \SDKGenerator\Runtime\Omitted::Value, \TrustpilotSDK\Enums\OrderByEnum|null|\SDKGenerator\Runtime\Omitted $orderBy = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $page = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $perPage = \SDKGenerator\Runtime\Omitted::Value, array|null|\SDKGenerator\Runtime\Omitted $stars = \SDKGenerator\Runtime\Omitted::Value)
     {
         $this->apikey = $apikey;
         if ($language !== \SDKGenerator\Runtime\Omitted::Value) {

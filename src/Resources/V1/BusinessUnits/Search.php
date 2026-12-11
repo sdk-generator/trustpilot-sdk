@@ -14,10 +14,6 @@ final class Search extends \TrustpilotSDK\Client
                 'ApiKey' => [],
             ],
         ],
-        'errors' => [
-            400 => null,
-            401 => null,
-        ],
         'errorResponses' => [
             400 => [
                 'type' => null,

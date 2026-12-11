@@ -6,12 +6,7 @@ namespace TrustpilotSDK\Params\Query\V1\PrivateResource\BusinessUnits\ByBusiness
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'page' => 'page',
-            'perPage' => 'perPage',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public ?int $page;
     public ?int $perPage;

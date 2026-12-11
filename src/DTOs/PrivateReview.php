@@ -37,7 +37,7 @@ final class PrivateReview extends \SDKGenerator\Runtime\DTO
             $this->stars = $value;
         }
     }
-    public \TrustpilotSDK\Enums\PrivateReview\StatusEnum $status;
+    public \TrustpilotSDK\Enums\StatusEnum $status;
     /**
      * Review body text
      */
@@ -63,7 +63,7 @@ final class PrivateReview extends \SDKGenerator\Runtime\DTO
             'language' => is_string($value) ? $this->language = $value : parent::assignMember($name, $value),
             'orderId' => is_string($value) ? $this->orderId = $value : parent::assignMember($name, $value),
             'stars' => is_int($value) ? $this->stars = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \TrustpilotSDK\Enums\PrivateReview\StatusEnum::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \TrustpilotSDK\Enums\StatusEnum::from($value) : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
             'title' => is_string($value) ? $this->title = $value : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
