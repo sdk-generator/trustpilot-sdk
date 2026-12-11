@@ -10,12 +10,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
         'apikey',
         'locale',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'apikey' => 'apikey',
-            'locale' => 'locale',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public string $apikey;
     public string $locale;

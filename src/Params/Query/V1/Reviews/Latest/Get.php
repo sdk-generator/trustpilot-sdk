@@ -11,15 +11,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
         'count',
         'language',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'apikey' => 'apikey',
-            'count' => 'count',
-            'filterUsersWithoutImages' => 'filterUsersWithoutImages',
-            'language' => 'language',
-            'locale' => 'locale',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'count' => [

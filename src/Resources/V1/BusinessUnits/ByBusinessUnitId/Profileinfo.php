@@ -14,9 +14,6 @@ final class Profileinfo extends \TrustpilotSDK\Client
                 'ApiKey' => [],
             ],
         ],
-        'errors' => [
-            404 => null,
-        ],
         'errorResponses' => [
             404 => [
                 'type' => null,

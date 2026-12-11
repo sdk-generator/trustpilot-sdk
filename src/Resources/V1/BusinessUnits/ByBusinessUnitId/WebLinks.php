@@ -14,7 +14,7 @@ final class WebLinks extends \TrustpilotSDK\Client
                 'ApiKey' => [],
             ],
         ],
-        'responseType' => '\\TrustpilotSDK\\Responses\\V1\\BusinessUnits\\ByBusinessUnitId\\WebLinks\\Get',
+        'responseType' => '\\stdClass',
     ];
 
     /**
@@ -22,12 +22,12 @@ final class WebLinks extends \TrustpilotSDK\Client
      *
      * Obtain links to the business unit's public profile page on Trustpilot.
      */
-    public function get(string $businessUnitId, ?\TrustpilotSDK\Params\Query\V1\BusinessUnits\ByBusinessUnitId\WebLinks\Get $query = null): \TrustpilotSDK\Responses\V1\BusinessUnits\ByBusinessUnitId\WebLinks\Get
+    public function get(string $businessUnitId, ?\TrustpilotSDK\Params\Query\V1\BusinessUnits\ByBusinessUnitId\WebLinks\Get $query = null): \stdClass
     {
         if ($query === null) {
             throw new \InvalidArgumentException('Required query parameters are absent.');
         }
-        /** @var \TrustpilotSDK\Responses\V1\BusinessUnits\ByBusinessUnitId\WebLinks\Get $result */
+        /** @var \stdClass $result */
         $result = $this->executeInputs(self::operation(self::GET), path: ['businessUnitId' => $businessUnitId], query: $query);
         return $result;
     }
