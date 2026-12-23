@@ -1,17 +1,19 @@
 <?php
 declare(strict_types=1);
 
-namespace TrustpilotSDK\DTO;
+namespace TrustpilotSDK\DTOs;
 
 use \SDKRuntime\Attributes\Range;
 use \SDKRuntime\Models\DTO;
+use \TrustpilotSDK\DTOs\PrivateReview\BusinessUnit;
+use \TrustpilotSDK\DTOs\Review\Consumer;
 use \TrustpilotSDK\Enums\Status;
 
-final class PrivateReview extends DTO
+final class Review extends DTO
 {
-    public PrivateReviewBusinessUnit $businessUnit;
+    public BusinessUnit $businessUnit;
 
-    public PrivateReviewConsumer $consumer;
+    public Consumer $consumer;
 
     public string $createdAt;
 
@@ -31,6 +33,4 @@ final class PrivateReview extends DTO
     public string $updatedAt;
 
     public string $verificationLevel;
-
-    public string $orderId;
 }

@@ -1,13 +1,14 @@
 <?php
 declare(strict_types=1);
 
-namespace TrustpilotSDK\DTO;
+namespace TrustpilotSDK\DTOs;
 
 use \SDKRuntime\Models\DTO;
+use \TrustpilotSDK\DTOs\BusinessUnitProfile\{Contact, NumberOfReviews};
 
 final class BusinessUnitProfile extends DTO
 {
-    public BusinessUnitProfileContact $contact;
+    public Contact $contact;
 
     public string $countryCode;
 
@@ -17,7 +18,7 @@ final class BusinessUnitProfile extends DTO
 
     public string $name;
 
-    public BusinessUnitProfileNumberOfReviews $numberOfReviews;
+    public NumberOfReviews $numberOfReviews;
 
     public float $stars;
 

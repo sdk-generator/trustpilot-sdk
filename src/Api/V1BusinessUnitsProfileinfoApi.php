@@ -8,7 +8,7 @@ use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
 use \TrustpilotSDK\TrustpilotSDK;
-use \TrustpilotSDK\DTO\BusinessUnitProfile;
+use \TrustpilotSDK\DTOs\BusinessUnitProfile;
 use \TrustpilotSDK\Query\ApikeyQuery;
 
 final class V1BusinessUnitsProfileinfoApi extends TrustpilotSDK

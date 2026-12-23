@@ -13,6 +13,8 @@ Look up a company on Trustpilot, read its profile, categories and web links, and
 
 ## Runtime 4 preview
 
+Import [`Consumer`](docs/OPERATIONS.md#dto-imports) from `TrustpilotSDK\DTOs\Review`.
+
 Use [`Stars`](docs/OPERATIONS.md#enum-example) for `GetBusinessUnitReviewsQueryStars`. The sections below describe the published Runtime 3 package.
 
 ## Why this SDK

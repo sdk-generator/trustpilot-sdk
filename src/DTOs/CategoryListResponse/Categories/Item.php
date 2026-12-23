@@ -1,11 +1,11 @@
 <?php
 declare(strict_types=1);
 
-namespace TrustpilotSDK\DTO;
+namespace TrustpilotSDK\DTOs\CategoryListResponse\Categories;
 
 use \SDKRuntime\Models\DTO;
 
-final class CategoryListResponseCategoriesItem extends DTO
+final class Item extends DTO
 {
     public string $id;
 

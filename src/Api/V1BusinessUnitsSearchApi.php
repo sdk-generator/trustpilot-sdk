@@ -7,7 +7,7 @@ use \UnexpectedValueException;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \TrustpilotSDK\TrustpilotSDK;
-use \TrustpilotSDK\DTO\BusinessUnitSearchResponse;
+use \TrustpilotSDK\DTOs\BusinessUnitSearchResponse;
 use \TrustpilotSDK\Query\SearchBusinessUnitsQuery;
 
 final class V1BusinessUnitsSearchApi extends TrustpilotSDK

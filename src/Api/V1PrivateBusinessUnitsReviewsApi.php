@@ -8,7 +8,7 @@ use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
 use \TrustpilotSDK\TrustpilotSDK;
-use \TrustpilotSDK\DTO\PrivateReviewListResponse;
+use \TrustpilotSDK\DTOs\PrivateReviewListResponse;
 use \TrustpilotSDK\Query\GetPrivateBusinessUnitReviewsQuery;
 
 final class V1PrivateBusinessUnitsReviewsApi extends TrustpilotSDK

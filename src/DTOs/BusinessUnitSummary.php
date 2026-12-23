@@ -1,9 +1,10 @@
 <?php
 declare(strict_types=1);
 
-namespace TrustpilotSDK\DTO;
+namespace TrustpilotSDK\DTOs;
 
 use \SDKRuntime\Models\DTO;
+use \TrustpilotSDK\DTOs\BusinessUnitSummary\NumberOfReviews;
 
 final class BusinessUnitSummary extends DTO
 {
@@ -15,7 +16,7 @@ final class BusinessUnitSummary extends DTO
 
     public string $name;
 
-    public BusinessUnitSummaryNumberOfReviews $numberOfReviews;
+    public NumberOfReviews $numberOfReviews;
 
     public float $stars;
 

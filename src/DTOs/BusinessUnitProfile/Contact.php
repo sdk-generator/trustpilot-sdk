@@ -1,11 +1,11 @@
 <?php
 declare(strict_types=1);
 
-namespace TrustpilotSDK\DTO;
+namespace TrustpilotSDK\DTOs\BusinessUnitProfile;
 
 use \SDKRuntime\Models\DTO;
 
-final class BusinessUnitProfileContact extends DTO
+final class Contact extends DTO
 {
     public string $email;
 

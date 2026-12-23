@@ -1,11 +1,11 @@
 <?php
 declare(strict_types=1);
 
-namespace TrustpilotSDK\DTO;
+namespace TrustpilotSDK\DTOs\BusinessUnitProfile;
 
 use \SDKRuntime\Models\DTO;
 
-final class BusinessUnitProfileNumberOfReviews extends DTO
+final class NumberOfReviews extends DTO
 {
     public int $fiveStars;
 

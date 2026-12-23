@@ -1,11 +1,11 @@
 <?php
 declare(strict_types=1);
 
-namespace TrustpilotSDK\DTO;
+namespace TrustpilotSDK\DTOs\PrivateReview;
 
 use \SDKRuntime\Models\DTO;
 
-final class PrivateReviewBusinessUnit extends DTO
+final class BusinessUnit extends DTO
 {
     public string $id;
 }

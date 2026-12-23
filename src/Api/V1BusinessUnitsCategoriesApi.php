@@ -8,7 +8,7 @@ use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
 use \TrustpilotSDK\TrustpilotSDK;
-use \TrustpilotSDK\DTO\CategoryListResponse;
+use \TrustpilotSDK\DTOs\CategoryListResponse;
 use \TrustpilotSDK\Query\ApikeyQuery;
 
 final class V1BusinessUnitsCategoriesApi extends TrustpilotSDK

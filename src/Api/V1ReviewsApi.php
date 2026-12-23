@@ -8,7 +8,7 @@ use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
 use \TrustpilotSDK\TrustpilotSDK;
-use \TrustpilotSDK\DTO\Review2;
+use \TrustpilotSDK\DTOs\Review2;
 use \TrustpilotSDK\Query\ApikeyQuery;
 
 final class V1ReviewsApi extends TrustpilotSDK

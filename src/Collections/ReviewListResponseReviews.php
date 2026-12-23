@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace TrustpilotSDK\Collections;
 
-use \TrustpilotSDK\DTO\Review;
+use \TrustpilotSDK\DTOs\Review;
 use \TypedArray\TypedCollection;
 
 final class ReviewListResponseReviews extends TypedCollection

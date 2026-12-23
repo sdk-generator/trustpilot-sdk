@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace TrustpilotSDK\Collections;
 
-use \TrustpilotSDK\DTO\BusinessUnitSummary;
+use \TrustpilotSDK\DTOs\BusinessUnitSummary;
 use \TypedArray\TypedCollection;
 
 final class BusinessUnitSearchResponseBusinesses extends TypedCollection

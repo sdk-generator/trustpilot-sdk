@@ -1,5 +1,13 @@
 # Trustpilot SDK for PHP: operations
 
+## DTO imports
+
+In the Runtime 4 preview, named DTOs follow the schema hierarchy. Inline DTOs follow the route and HTTP verb. See [`Consumer`](../src/DTOs/Review/Consumer.php) in this SDK.
+
+```php
+use \TrustpilotSDK\DTOs\Review\Consumer;
+```
+
 ## Enum example
 
 Items of [`GetBusinessUnitReviewsQueryStars`](../src/Collections/GetBusinessUnitReviewsQueryStars.php) use [`Stars`](../src/Enums/Stars.php). The following Runtime 4 example uses the wire value `1`.
