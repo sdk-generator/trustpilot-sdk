@@ -6,7 +6,7 @@ namespace TrustpilotSDK\DTOs;
 use \SDKRuntime\Attributes\Range;
 use \SDKRuntime\Models\DTO;
 use \TrustpilotSDK\DTOs\PrivateReview\{BusinessUnit, Consumer};
-use \TrustpilotSDK\Enums\Status;
+use \TrustpilotSDK\Enums\PrivateReviewStatus;
 
 final class PrivateReview extends DTO
 {
@@ -23,7 +23,7 @@ final class PrivateReview extends DTO
     #[Range(min: 1, max: 5)]
     public int $stars;
 
-    public Status $status;
+    public PrivateReviewStatus $status;
 
     public string $text;
 

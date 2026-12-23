@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace TrustpilotSDK\Enums;
 
-enum Status: string
+enum PrivateReviewStatus: string
 {
     case Active = 'active';
     case Archived = 'archived';

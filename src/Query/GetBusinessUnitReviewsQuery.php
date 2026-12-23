@@ -6,7 +6,7 @@ namespace TrustpilotSDK\Query;
 use \SDKRuntime\Attributes\{Range, Required};
 use \SDKRuntime\Request\QueryParams;
 use \TrustpilotSDK\Collections\GetBusinessUnitReviewsQueryStars;
-use \TrustpilotSDK\Enums\OrderBy;
+use \TrustpilotSDK\Enums\V1\BusinessUnits\ByBusinessUnitId\Reviews\Get\QueryOrderBy;
 
 final class GetBusinessUnitReviewsQuery extends QueryParams
 {
@@ -15,7 +15,7 @@ final class GetBusinessUnitReviewsQuery extends QueryParams
 
     public string $language;
 
-    public OrderBy $orderBy;
+    public QueryOrderBy $orderBy;
 
     public int $page;
 

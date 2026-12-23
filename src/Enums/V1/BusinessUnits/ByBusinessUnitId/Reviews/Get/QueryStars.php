@@ -1,9 +1,9 @@
 <?php
 declare(strict_types=1);
 
-namespace TrustpilotSDK\Enums;
+namespace TrustpilotSDK\Enums\V1\BusinessUnits\ByBusinessUnitId\Reviews\Get;
 
-enum Stars: int
+enum QueryStars: int
 {
     case N1 = 1;
     case N2 = 2;

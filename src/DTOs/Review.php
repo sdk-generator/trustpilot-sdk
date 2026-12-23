@@ -7,7 +7,7 @@ use \SDKRuntime\Attributes\Range;
 use \SDKRuntime\Models\DTO;
 use \TrustpilotSDK\DTOs\PrivateReview\BusinessUnit;
 use \TrustpilotSDK\DTOs\Review\Consumer;
-use \TrustpilotSDK\Enums\Status;
+use \TrustpilotSDK\Enums\ReviewStatus;
 
 final class Review extends DTO
 {
@@ -24,7 +24,7 @@ final class Review extends DTO
     #[Range(min: 1, max: 5)]
     public int $stars;
 
-    public Status $status;
+    public ReviewStatus $status;
 
     public string $text;
 
