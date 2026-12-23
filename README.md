@@ -11,6 +11,10 @@ Look up a company on Trustpilot, read its profile, categories and web links, and
 
 > Unofficial. Not affiliated with, endorsed by or supported by Trustpilot. See [NOTICE.md](NOTICE.md).
 
+## Runtime 4 preview
+
+Use [`Stars`](docs/OPERATIONS.md#enum-example) for `GetBusinessUnitReviewsQueryStars`. The sections below describe the published Runtime 3 package.
+
 ## Why this SDK
 
 - Business Units API and Reviews API in one package: search, profile, categories, web links, public and private reviews, latest reviews, likes.

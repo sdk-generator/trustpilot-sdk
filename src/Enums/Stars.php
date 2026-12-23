@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace TrustpilotSDK\Enums;
 
-enum GetBusinessUnitReviewsQueryStarsItem: int
+enum Stars: int
 {
     case N1 = 1;
     case N2 = 2;

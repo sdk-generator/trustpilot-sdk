@@ -1,5 +1,18 @@
 # Trustpilot SDK for PHP: operations
 
+## Enum example
+
+Items of [`GetBusinessUnitReviewsQueryStars`](../src/Collections/GetBusinessUnitReviewsQueryStars.php) use [`Stars`](../src/Enums/Stars.php). The following Runtime 4 example uses the wire value `1`.
+
+```php
+use \TrustpilotSDK\Collections\GetBusinessUnitReviewsQueryStars;
+use \TrustpilotSDK\Enums\Stars;
+
+$values = new GetBusinessUnitReviewsQueryStars([Stars::N1]);
+```
+
+## Published Runtime 3 operations
+
 11 operations. Each is a static method of a facade class (`TrustpilotSDK\...`); configure the SDK once with `TrustpilotAPISDK::configure()`, then call them. The same operations are available on a connection object: `Client::connect($configuration)->resource(ResourceClass::class)`.
 
 | Operation | HTTP | Path | Call |
