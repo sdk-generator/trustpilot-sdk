@@ -1,11 +1,12 @@
 <?php
-
 declare(strict_types=1);
 
 namespace TrustpilotSDK\Collections;
 
-/** @extends \TypedArray\TypedArray<\TrustpilotSDK\DTOs\PrivateReview> */
-final class PrivateReviewArray extends \TypedArray\TypedArray
+use \TrustpilotSDK\DTOs\PrivateReview;
+use \TypedArray\TypedCollection;
+
+final class PrivateReviewArray extends TypedCollection
 {
-    protected string $expected_type = \TrustpilotSDK\DTOs\PrivateReview::class;
+    protected PrivateReview $type;
 }

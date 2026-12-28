@@ -1,10 +1,12 @@
 <?php
-
 declare(strict_types=1);
 
 namespace TrustpilotSDK\DTOs;
 
-final class CategoryListResponse extends \SDKGenerator\Runtime\DTO
+use \SDKRuntime\Models\DTO;
+use \TrustpilotSDK\Collections\CategoryListResponse\Categories;
+
+final class CategoryListResponse extends DTO
 {
-    public \TrustpilotSDK\Collections\CategoryListResponse\CategoriesArray $categories;
+    public Categories $categories;
 }
