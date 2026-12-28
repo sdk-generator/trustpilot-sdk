@@ -10,13 +10,13 @@ use \TrustpilotSDK\DTOs\Review\Consumer;
 
 ## Enum example
 
-Items of [`GetBusinessUnitReviewsQueryStars`](../src/Collections/GetBusinessUnitReviewsQueryStars.php) use [`QueryStars`](../src/Enums/V1/BusinessUnits/ByBusinessUnitId/Reviews/Get/QueryStars.php). The following Runtime 4 example uses the wire value `1`.
+Items of [`StarsList`](../src/Collections/V1/BusinessUnits/ByBusinessUnitId/Reviews/Get/Query/Stars.php) use [`QueryStars`](../src/Enums/V1/BusinessUnits/ByBusinessUnitId/Reviews/Get/QueryStars.php). The following Runtime 4 example uses the wire value `1`.
 
 ```php
-use \TrustpilotSDK\Collections\GetBusinessUnitReviewsQueryStars;
+use \TrustpilotSDK\Collections\V1\BusinessUnits\ByBusinessUnitId\Reviews\Get\Query\Stars as StarsList;
 use \TrustpilotSDK\Enums\V1\BusinessUnits\ByBusinessUnitId\Reviews\Get\QueryStars;
 
-$values = new GetBusinessUnitReviewsQueryStars([QueryStars::N1]);
+$values = new StarsList([QueryStars::N1]);
 ```
 
 ## Published Runtime 3 operations

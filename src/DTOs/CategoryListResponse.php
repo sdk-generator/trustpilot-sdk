@@ -4,9 +4,9 @@ declare(strict_types=1);
 namespace TrustpilotSDK\DTOs;
 
 use \SDKRuntime\Models\DTO;
-use \TrustpilotSDK\Collections\CategoryListResponseCategories;
+use \TrustpilotSDK\Collections\CategoryListResponse\Categories;
 
 final class CategoryListResponse extends DTO
 {
-    public CategoryListResponseCategories $categories;
+    public Categories $categories;
 }
